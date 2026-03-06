@@ -1,4 +1,4 @@
-# Tejas Mini Task API
+# Mini Task API
 
 Ultra-simple Flask backend with 5 routes and SQLite. Good as a "proof of code."
 
